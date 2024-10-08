@@ -12,6 +12,8 @@ from codigo import codigo_bp
 from datetime import timedelta
 from firebase_admin import firestore
 from ModuloContable import modulo_contable_bp
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Añadir secret key
